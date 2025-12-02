@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotels - Search Results</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Voyage Planner</h1>
+            <nav class="main-nav">
+                <a href="index1.html">Home</a>
+                <a href="flights.html">Flights</a>
+                <a href="hotels.html" class="active">Hotels</a>
+                <a href="packages.html">Packages</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h2>Hotels in London - Feb 10 - Feb 15</h2>
+
+        <div class="results-grid">
+            
+            <aside class="filter-sidebar">
+                <h3>Filters</h3>
+                
+                <div class="filter-group">
+                    <h4>Star Rating</h4>
+                    <label><input type="checkbox"> 5 Stars</label>
+                    <label><input type="checkbox"> 4 Stars</label>
+                    <label><input type="checkbox"> 3 Stars</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4>Amenities</h4>
+                    <label><input type="checkbox"> Free WiFi</label>
+                    <label><input type="checkbox"> Pool</label>
+                    <label><input type="checkbox"> Pet-friendly</label>
+                </div>
+            </aside>
+
+            <section class="results-list">
+                <div class="result-card hotel-card">
+                    <div class="hotel-image">
+                        <img src="img/p1.PNG">
+
+[Image of a luxury hotel room]
+</div>
+                    <div class="hotel-details">
+                        <h3>The Grand Plaza Hotel</h3>
+                        <div class="rating">★★★★★ (5.0)</div>
+                        <p class="location">Westminster, London</p>
+                        <p class="amenities">WiFi | Pool | Spa</p>
+                    </div>
+                    <div class="price-action">
+                        <div class="price">$250 / night</div>
+                        <button class="btn">Book Now</button>
+                    </div>
+                </div>
+
+                <div class="result-card hotel-card">
+                    <div class="hotel-image"><img src="img/p2.PNG"></div>
+                    <div class="hotel-details">
+                        <h3>Boutique Stay Kensington</h3>
+                        <div class="rating">★★★★☆ (4.5)</div>
+                        <p class="location">Kensington, London</p>
+                        <p class="amenities">WiFi | Breakfast</p>
+                    </div>
+                    <div class="price-action">
+                        <div class="price">$150 / night</div>
+                        <button class="btn">Book Now</button>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+</body>
+</html>

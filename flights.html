@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flight - Search Results</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Voyage Planner</h1>
+            <nav class="main-nav">
+                <a href="index1.html">Home</a>
+                <a href="flights.html" class="active">Flights</a>
+                <a href="hotels.html">Hotels</a>
+                <a href="packages.html">Packages</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h2>Flights from JFK to LHR - Jan 15 - Jan 22</h2>
+
+        <div class="results-grid">
+            
+            <aside class="filter-sidebar">
+                <h3>Filters</h3>
+                
+                <div class="filter-group">
+                    <h4>Stops</h4>
+                    <label><input type="checkbox"> Non-stop (5)</label>
+                    <label><input type="checkbox"> 1 Stop (12)</label>
+                    <label><input type="checkbox"> 2+ Stops (3)</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4>Price Range</h4>
+                    <input type="range" min="500" max="2000" value="1200">
+                    <p>$500 - $2000</p>
+                </div>
+
+                <div class="filter-group">
+                    <h4>Airlines</h4>
+                    <label><input type="checkbox"> Delta</label>
+                    <label><input type="checkbox"> British Airways</label>
+                    <label><input type="checkbox"> Virgin Atlantic</label>
+                </div>
+            </aside>
+
+            <section class="results-list">
+                <div class="result-card flight-card">
+                    <div class="flight-details">
+                        <div class="time-info">
+                            <span class="departure">08:00</span> - <span class="arrival">17:00</span>
+                        </div>
+                        <div class="duration">
+                            9h 00m (Non-stop)
+                        </div>
+                        <div class="airline">
+                            <span class="airline-logo">
+
+[Image of Airline Logo]
+</span> British Airways
+                        </div>
+                    </div>
+                    <div class="price-action">
+                        <div class="price">$785</div>
+                        <button class="btn">View Deal</button>
+                    </div>
+                </div>
+
+                <div class="result-card flight-card">
+                    <div class="flight-details">
+                        <div class="time-info">
+                            <span class="departure">10:30</span> - <span class="arrival">22:45</span>
+                        </div>
+                        <div class="duration">
+                            11h 15m (1 Stop)
+                        </div>
+                        <div class="airline">
+                            <span class="airline-logo">
+
+[Image of Airline Logo]
+</span> Delta
+                        </div>
+                    </div>
+                    <div class="price-action">
+                        <div class="price">$650</div>
+                        <button class="btn">View Deal</button>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+</body>
+</html>

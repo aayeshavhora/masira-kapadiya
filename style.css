@@ -1,0 +1,288 @@
+/* General Resets and Layout */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7f9;
+    color: #333;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+/* Header and Navigation */
+header {
+    background-color: #007bff; /* Primary Blue */
+    color: white;
+    padding: 10px 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    margin: 0;
+    display: inline-block;
+}
+
+.main-nav {
+    display: inline-block;
+    margin-left: 50px;
+}
+
+.main-nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 5px 5px 0 0;
+    transition: background-color 0.3s;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+    background-color: #0056b3;
+}
+
+/* Search Tabs on Index.html */
+.search-tabs {
+    display: flex;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #ccc;
+}
+
+.tab-button {
+    background: none;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 16px;
+    border-bottom: 3px solid transparent;
+    transition: border-color 0.3s;
+    font-weight: bold;
+    color: #555;
+}
+
+.tab-button.active {
+    border-bottom: 3px solid #007bff;
+    color: #007bff;
+}
+
+.search-content {
+    display: none;
+    padding: 20px;
+    background: white;
+    border-radius: 0 5px 5px 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.search-content.active {
+    display: block;
+}
+
+/* Forms */
+.search-form, .contact-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    align-items: flex-end; /* Align button to the bottom */
+}
+
+.contact-form {
+    display: block;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    min-width: 150px;
+    flex: 1; /* Allows inputs to grow */
+}
+
+.contact-form .input-group {
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.input-group input, 
+.input-group select,
+.input-group textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 100%; /* Important for contact form */
+    box-sizing: border-box;
+}
+
+/* Buttons */
+.btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.primary-btn {
+    background-color: #28a745; /* Green for CTA */
+    color: white;
+    height: 42px; /* Match input height */
+    line-height: 1.5;
+}
+
+.primary-btn:hover {
+    background-color: #1e7e34;
+}
+
+/* Results Layout */
+.results-grid {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.filter-sidebar {
+    width: 250px;
+    padding: 20px;
+    background: white;
+    border-radius: 5px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.results-list {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.filter-group {
+    margin-bottom: 15px;
+    padding-bottom: 10px;
+    border-bottom: 1px dashed #eee;
+}
+
+.filter-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: normal;
+}
+
+/* Result Cards */
+.result-card {
+    background: white;
+    padding: 15px;
+    border-radius: 5px;
+    box-shadow: 0 1px 5px rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Flight Card specific layout */
+.flight-card {
+    display: grid;
+    grid-template-columns: 3fr 1fr; /* Details and Price/Action */
+    align-items: center;
+}
+
+.flight-details .time-info {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #333;
+}
+
+.flight-details .airline {
+    margin-top: 5px;
+    color: #555;
+}
+
+.price-action .price {
+    font-size: 1.8em;
+    color: #d9534f; /* Red for price */
+    font-weight: bold;
+    margin-bottom: 10px;
+    text-align: right;
+}
+
+/* Hotel Card specific layout */
+.hotel-card {
+    display: grid;
+    grid-template-columns: 150px 3fr 1fr;
+    gap: 15px;
+}
+
+.hotel-image {
+    background-color: #ccc;
+    height: 100px;
+    border-radius: 4px;
+    line-height: 100px;
+    text-align: center;
+    overflow: hidden;
+}
+
+.hotel-details h3 {
+    margin-top: 0;
+}
+
+.hotel-details .rating {
+    color: gold;
+    font-size: 1.1em;
+}
+
+/* Package Card specific layout */
+.package-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.package-card {
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.package-card:hover {
+    transform: translateY(-5px);
+}
+
+.package-image {
+    height: 180px;
+    background-color: #5bc0de;
+    line-height: 180px;
+    text-align: center;
+    color: white;
+    font-weight: bold;
+}
+
+.package-content {
+    padding: 15px;
+}
+
+.package-price {
+    margin: 10px 0 15px;
+    text-align: right;
+}
+
+.package-price .price-label {
+    display: block;
+    font-size: 0.8em;
+    color: #777;
+}
+
+.package-price .price-value {
+    font-size: 2em;
+    color: #d9534f;
+    font-weight: bold;
+}

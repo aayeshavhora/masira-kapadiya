@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Aggregator Mockup - Home</title>
+    <link rel="stylesheet" href="style.css">
+    </head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Voyage Planner</h1>
+            <nav class="main-nav">
+                <a href="index1.html" class="active">Home</a>
+                <a href="flights.html">Flights</a>
+                <a href="hotels.html">Hotels</a>
+                <a href="packages.html">Packages</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container hero">
+        <h2>Book Your Next Adventure</h2>
+        
+        <div class="search-tabs">
+            <button class="tab-button active" data-tab="flight-search">Flights</button>
+            <button class="tab-button" data-tab="hotel-search">Hotels</button>
+            <button class="tab-button" data-tab="package-search">Packages</button>
+        </div>
+
+        <div id="flight-search" class="search-content active">
+            <form action="flights.html" method="get" class="search-form">
+                <div class="input-group">
+                    <label for="f-origin">Origin</label>
+                    <input type="text" id="f-origin" placeholder="e.g., New York (JFK)" required>
+                </div>
+                <div class="input-group">
+                    <label for="f-dest">Destination</label>
+                    <input type="text" id="f-dest" placeholder="e.g., London (LHR)" required>
+                </div>
+                <div class="input-group">
+                    <label for="f-depart">Departure</label>
+                    <input type="date" id="f-depart" required>
+                </div>
+                <div class="input-group">
+                    <label for="f-return">Return</label>
+                    <input type="date" id="f-return">
+                </div>
+                <div class="input-group">
+                    <label for="f-pax">Passengers</label>
+                    <input type="number" id="f-pax" value="1" min="1">
+                </div>
+                <button type="submit" class="btn primary-btn">Search Flights</button>
+            </form>
+        </div>
+
+        <div id="hotel-search" class="search-content">
+            <form action="hotels.html" method="get" class="search-form">
+                <div class="input-group">
+                    <label for="h-dest">Destination</label>
+                    <input type="text" id="h-dest" placeholder="City or Hotel Name" required>
+                </div>
+                <div class="input-group">
+                    <label for="h-checkin">Check-in</label>
+                    <input type="date" id="h-checkin" required>
+                </div>
+                <div class="input-group">
+                    <label for="h-checkout">Check-out</label>
+                    <input type="date" id="h-checkout" required>
+                </div>
+                 <div class="input-group">
+                    <label for="h-guests">Guests</label>
+                    <input type="number" id="h-guests" value="2" min="1">
+                </div>
+                <button type="submit" class="btn primary-btn">Search Hotels</button>
+            </form>
+        </div>
+
+        <div id="package-search" class="search-content">
+            <form action="packages.html" method="get" class="search-form">
+                <div class="input-group">
+                    <label for="p-dest">Destination</label>
+                    <input type="text" id="p-dest" placeholder="City or Region" required>
+                </div>
+                <div class="input-group">
+                    <label for="p-date">Travel Date</label>
+                    <input type="date" id="p-date" required>
+                </div>
+                <div class="input-group">
+                    <label for="p-type">Package Type</label>
+                    <select id="p-type">
+                        <option value="fh">Flight + Hotel</option>
+                        <option value="fhc">Flight + Hotel + Car</option>
+                        <option value="h">Hotel Only</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn primary-btn">Find Packages</button>
+            </form>
+        </div>
+        
+    </main>
+    
+    <script src="script.js"></script>
+</body>
+</html>
